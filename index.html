@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 
@@ -16,7 +15,6 @@
 <body>
 
     <header>
-
         <nav class="navbar">
 
             <div class="logo">
@@ -31,40 +29,35 @@
                 <li><a href="#contact" class="nav-link">Kontak</a></li>
             </ul>
 
-        </nav>
+            <button id="darkModeToggle" type="button">
+                🌙 Dark Mode
+            </button>
 
+        </nav>
     </header>
 
     <main>
 
         <section id="home" class="hero">
-
             <h1>Halo, Saya Helmy Zahri Fajar Aulia Alhadi!</h1>
-
             <p>
                 pribadi yang aktif dan selalu ingin tahu dan belajar hal baru.
             </p>
-
         </section>
 
         <section id="about">
-
             <h2>Tentang Saya</h2>
-
             <p>
                 Saya adalah mahasiswa UIN Syarif Hidayatullah Jakarta,
                 Fakultas Sains dan Teknologi, Program Studi Sistem
                 Informasi Angkatan 2026.
             </p>
-
         </section>
 
         <section id="skills">
-
             <h2>Skill Saya</h2>
 
             <table border="1">
-
                 <tr>
                     <th>No</th>
                     <th>Nama Skill</th>
@@ -94,13 +87,10 @@
                     <td>Public Speaking</td>
                     <td>Basic</td>
                 </tr>
-
             </table>
-
         </section>
 
         <section id="proyek">
-
             <h2>Proyek Saya</h2>
 
             <div class="project-container">
@@ -133,27 +123,25 @@
                 </div>
 
             </div>
-
         </section>
 
         <section id="contact">
-
             <h2>Hubungi Saya</h2>
 
-            <form>
+            <form id="contactForm">
 
-                <label>Nama:</label>
-                <input type="text" name="nama" required>
-
-                <br><br>
-
-                <label>Email:</label>
-                <input type="email" name="email" required>
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required>
 
                 <br><br>
 
-                <label>Pesan:</label>
-                <textarea name="pesan" required></textarea>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <br><br>
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" required></textarea>
 
                 <br><br>
 
@@ -161,15 +149,17 @@
 
             </form>
 
+            <p id="confirmationMessage" aria-live="polite"></p>
+
         </section>
 
     </main>
 
     <footer>
-
         <p>Copyright 2026 - Helmy Zahri</p>
-
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
